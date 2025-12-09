@@ -11,7 +11,7 @@ class AgenteEvolutivo(Agent):
 
     # Aumentamos o input_size de 4 para 6 (4 sensores + 2 coordenadas)
     INPUT_SIZE = 6 
-    HIDDEN_SIZE = 12 
+    HIDDEN_SIZE = 16 
     OUTPUT_SIZE = 4
     
     def __init__(self, pos_inicial, lab_size=(9, 9), rede_neuronal=None):

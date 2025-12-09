@@ -1,3 +1,4 @@
+
 import tkinter as tk
 from tkinter import ttk, messagebox
 import json
@@ -15,7 +16,8 @@ class MainFix:
         self.motor: MotorDeSimulacao = None
         self.labirinto_display = [] 
 
-        self.CELL_SIZE = 40
+        # Tamanho da célula reduzido de 40 para 25
+        self.CELL_SIZE = 25
         self.SPEED = 800  # Velocidade do loop automático em ms
 
         self.agente = None

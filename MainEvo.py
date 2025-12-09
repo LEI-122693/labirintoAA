@@ -25,7 +25,8 @@ class MainEvo:
         self.brain_file = brain_file
         
         self.motor = None
-        self.CELL_SIZE = 40
+        # Tamanho da célula reduzido de 40 para 25
+        self.CELL_SIZE = 25 
         # Velocidade: 300ms (um pouco mais rápido que o fixo para ser dinâmico)
         self.SPEED = 300 
         
@@ -98,7 +99,7 @@ class MainEvo:
         cols = len(self.labirinto[0])
         
         self.canvas = tk.Canvas(main_frame, width=cols*self.CELL_SIZE,
-                                height=rows*self.CELL_SIZE, bg="#e0e0e0")
+                                 height=rows*self.CELL_SIZE, bg="#e0e0e0")
         self.canvas.pack(pady=10)
         
         self.lbl_info = ttk.Label(main_frame, text="A carregar cérebro...", font=("Arial", 12))
